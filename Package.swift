@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VLCKit",
-            url: "https://github.com/MobileVLCKit-SPM/VLCKit-SPM/releases/download/4.0.0-alpha.20260929.1631/VLCKit-4.0.0-alpha.20260929.1631.zip",
-            checksum: "dd36556aa69414798394acf2755ec7bb389a35d96fcd4f76b308e7c00141b495"
+            url: "https://github.com/MobileVLCKit-SPM/VLCKit-SPM/releases/download/4.0.0-alpha.20261109.1916/VLCKit-4.0.0-alpha.20261109.1916.zip",
+            checksum: "07aa9a78ebd1d0315c0a6207a368a6b83c1aa2dcad77296e69deac100c5152ff"
         )
     ]
 )
