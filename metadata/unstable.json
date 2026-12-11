@@ -1,15 +1,15 @@
 {
-  "asset_name": "VLCKit-4.0.0-alpha.20261203.1741.zip",
-  "asset_path": "dist/VLCKit-4.0.0-alpha.20261203.1741.zip",
-  "asset_url": "https://github.com/MobileVLCKit-SPM/VLCKit-SPM/releases/download/4.0.0-alpha.20261203.1741/VLCKit-4.0.0-alpha.20261203.1741.zip",
+  "asset_name": "VLCKit-4.0.0-alpha.20261209.2142.zip",
+  "asset_path": "dist/VLCKit-4.0.0-alpha.20261209.2142.zip",
+  "asset_url": "https://github.com/MobileVLCKit-SPM/VLCKit-SPM/releases/download/4.0.0-alpha.20261209.2142/VLCKit-4.0.0-alpha.20261209.2142.zip",
   "channel": "unstable",
-  "checksum": "9a9f0da405865ab07576f4ad4701f22c34d1cec76f475c2d9361ec0f2754a73b",
+  "checksum": "072e50d94d856a39f055204c3b51a063328f52b35272756dd6b2f2f48d0810b7",
   "kit": "VLCKit",
-  "normalized_version": "4.0.0-alpha.20261203.1741",
+  "normalized_version": "4.0.0-alpha.20261209.2142",
   "prerelease": true,
-  "source_sha256": "0b64fb3008c1a4d8d8733d96e3ac726522fc814a4f026a0b1ac94bbd7bb4533d",
-  "source_url": "https://download.videolan.org/pub/cocoapods/unstable/VLCKit-4.0-20261203-1741.zip",
-  "tag": "4.0.0-alpha.20261203.1741",
-  "upstream_filename": "VLCKit-4.0-20261203-1741.zip",
-  "upstream_version": "4.0-20261203-1741"
+  "source_sha256": "d24dd8461168aa5a6e5f5248b0d21bd6dcf91345115c966da2edb19c8c480aa5",
+  "source_url": "https://download.videolan.org/pub/cocoapods/unstable/VLCKit-4.0-20261209-2142.zip",
+  "tag": "4.0.0-alpha.20261209.2142",
+  "upstream_filename": "VLCKit-4.0-20261209-2142.zip",
+  "upstream_version": "4.0-20261209-2142"
 }
